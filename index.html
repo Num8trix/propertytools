@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buy-to-Let ROI Calculator</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="container">
+<h1>Buy-to-Let ROI Calculator</h1>
+<p>Estimate annual profit and ROI.</p>
+<label>Purchase Price (£)</label><input id="price" type="number">
+<label>Deposit (£)</label><input id="deposit" type="number">
+<label>Monthly Rent (£)</label><input id="rent" type="number">
+<label>Annual Costs (£)</label><input id="costs" type="number">
+<label>Mortgage Interest Rate (%)</label><input id="interest" type="number" step="0.1">
+<button onclick="calculate()">Calculate</button>
+<div id="result" class="result"></div>
+</div>
+<script src="script.js"></script>
+</body></html>
